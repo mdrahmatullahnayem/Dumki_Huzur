@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>দুমকি হুজুর – মোঃ রহমত উল্লাহ নাঈম</title>
+<meta name="theme-color" content="#065f46"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;800&family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#065f46;--a:#d4a53a;--r:20px;--bg:#f6f5f0;--cd:#fff;--tx:#1c1f1d;--mu:#6b716d;--bd:#e7e5dc;--sh:0 8px 30px rgba(6,40,30,.08);--f:'Noto Sans Bengali';color-scheme:light}
+:root[data-t=dark]{--bg:#0d1512;--cd:#15201b;--tx:#eaf1ed;--mu:#93a29a;--bd:#233029;--sh:0 8px 30px rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:var(--f),'Hind Siliguri',sans-serif;background:var(--bg);color:var(--tx);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);line-height:1.55}
+.w{max-width:1120px;margin:auto;padding:0 14px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:linear-gradient(120deg,var(--p),color-mix(in srgb,var(--p) 70%,#000));color:#fff;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;padding-bottom:10px}
+.id{display:flex;align-items:center;gap:12px;min-width:0}
+.av{width:48px;height:48px;border-radius:50%;border:2px solid var(--a);background:#0003 center/cover;display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}
+.id b{display:block;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.id small{font-size:10.5px;letter-spacing:.15em;color:var(--a);text-transform:uppercase}
+.hr{display:flex;align-items:center;gap:10px;font-size:12px;text-align:right}
+.ib{width:38px;height:38px;border-radius:50%;border:0;background:#fff2;color:#fff;font-size:16px;cursor:pointer}
+
+/* ── LIVE CARD (YouTube / any link + TV news ticker) ── */
+#nt{padding:12px 0 0}
+#nt:empty{display:none}
+.livecard{background:var(--cd);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;border-left:5px solid var(--a)}
+.lv-head{display:flex;align-items:center;gap:8px;padding:9px 12px;background:linear-gradient(120deg,#0b3d30,var(--p));color:#fff;font-size:12.5px}
+.lv-dot{width:9px;height:9px;border-radius:50%;background:#ff3b30;animation:lvPulse 1.4s infinite;flex:none}
+@keyframes lvPulse{0%{box-shadow:0 0 0 0 #ff3b3099}70%{box-shadow:0 0 0 8px #ff3b3000}100%{box-shadow:0 0 0 0 #ff3b3000}}
+.lv-head b{font-size:13px;letter-spacing:.04em}
+.lv-title{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.92;font-size:12px}
+.lv-ext{color:#ffe29a;text-decoration:none;font-weight:700;font-size:11.5px;flex:none}
+.lv-snd{width:30px;height:30px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:14px;cursor:pointer;flex:none}
+.lv-frame{position:relative;aspect-ratio:16/9;background:#000}
+.lv-frame iframe,.lv-frame video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover}
+.lv-ticker{display:flex;align-items:stretch;background:color-mix(in srgb,var(--a) 14%,var(--cd));border-top:1px solid var(--bd);min-height:38px}
+.lv-lbl{flex:none;display:flex;align-items:center;background:var(--a);color:#1b1b1b;font-weight:800;font-size:11.5px;padding:0 11px;letter-spacing:.06em}
+.tv-box{flex:1;min-width:0;overflow:hidden;position:relative;height:2.5em;display:flex;align-items:center;padding:0 10px}
+.tv-line{display:block;width:100%;font-size:13.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:tvSlideUp .6s cubic-bezier(.22,1,.36,1) both}
+.tv-line .tkcd{color:#a8741a;font-weight:800;margin-left:6px}
+:root[data-t=dark] .tv-line .tkcd{color:var(--a)}
+@keyframes tvSlideUp{0%{opacity:0;transform:translateY(115%)}100%{opacity:1;transform:translateY(0)}}
+.lv-ticker .dots{flex:none;display:flex;align-items:center;gap:4px;padding:0 10px}
+.lv-ticker .dots i{width:7px;height:7px;border-radius:50%;background:#0003;cursor:pointer}
+.lv-ticker .dots i.on{background:var(--p)}
+:root[data-t=dark] .lv-ticker .dots i{background:#fff3}
+:root[data-t=dark] .lv-ticker .dots i.on{background:var(--a)}
+
+/* ── CLASS STATUS HORIZONTAL TICKER ── */
+.ticker{margin-top:12px;display:flex;align-items:stretch;background:var(--cd);border:1px solid var(--bd);border-left:4px solid var(--p);border-radius:14px;box-shadow:var(--sh);overflow:hidden;position:relative}
+.tk-lbl{flex:none;background:var(--p);color:#fff;font-weight:800;font-size:12px;padding:0 13px;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.tk-view{flex:1;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;padding:11px 0}
+.tk-inner{display:inline-flex;flex:0 0 auto;white-space:nowrap;will-change:transform;animation:tkScroll 26s linear infinite}
+.tk-seg{padding-right:64px;font-size:13.5px;font-weight:700;display:inline-block}
+.tk-seg #nc{color:var(--p)}
+:root[data-t=dark] .tk-seg #nc{color:var(--a)}
+.tk-seg #ncc{color:var(--mu);font-weight:400;font-size:12.5px}
+.tk-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:transparent;pointer-events:none}
+.tk-bar i{display:block;height:100%;width:0;background:var(--a);transition:width .6s linear}
+@keyframes tkScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker:hover .tk-inner,.ticker:focus-within .tk-inner{animation-play-state:paused}
+
+.hero{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin:18px 0}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:18px}
+.c h3{font-size:13px;color:var(--mu);margin-bottom:6px}
+.big{font-size:26px;font-weight:800;color:var(--p)}
+:root[data-t=dark] .big{color:var(--a)}
+.bar{height:6px;background:var(--bd);border-radius:9px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p);width:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font-size:11.5px;padding:4px 10px;border-radius:99px;border:1px solid var(--bd);background:var(--bg)}
+.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+nav button{flex:none;border:1px solid var(--bd);background:var(--cd);color:var(--tx);padding:9px 18px;border-radius:99px;font:600 14px var(--f);cursor:pointer}
+nav button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.g2{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--bd);font-size:14px}
+.kv span:first-child{color:var(--mu);flex:none}.kv span:last-child{font-weight:600;text-align:right}
+h2{font-size:17px;color:var(--p);margin-bottom:10px}:root[data-t=dark] h2{color:var(--a)}
+.q{background:linear-gradient(135deg,color-mix(in srgb,var(--a) 18%,var(--cd)),var(--cd));text-align:center;padding:26px 18px}
+.q .ar{font-size:24px;font-weight:700;font-family:'Noto Serif Bengali',serif;direction:rtl}
+.pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--bd);border-radius:14px;margin-bottom:8px;background:var(--cd)}
+.pr.off{opacity:.5}.pr.now{border-color:var(--p);box-shadow:0 0 0 2px color-mix(in srgb,var(--p) 25%,transparent)}
+.pr small{color:var(--mu);display:block;font-size:12px}
+.lk{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit;transition:.2s}.lk:hover{transform:translateY(-3px)}
+.lk i{width:44px;height:44px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-style:normal;font-size:20px;flex:none}
+.gs{display:flex;gap:8px;margin-top:12px}
+input,select,textarea{font:14px var(--f);color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:9px 11px;width:100%}
+.bt{border:0;border-radius:99px;padding:10px 20px;font:700 13px var(--f);background:var(--p);color:#fff;cursor:pointer}
+.bt.s{background:var(--bg);color:var(--tx);border:1px solid var(--bd)}.bt.d{background:#b3261e}
+footer{text-align:center;padding:30px 0 40px;color:var(--mu);font-size:12px}
+footer .bt{margin:6px 4px}
+#ov{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;overflow-y:auto;padding-top:env(safe-area-inset-top,0px)}
+#ov.on{display:block}
+.ah{position:sticky;top:0;background:var(--cd);border-bottom:1px solid var(--bd);padding:10px 14px;z-index:2;display:flex;gap:8px;align-items:center;justify-content:space-between}
+.at{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
+.at button{flex:none;font-size:12.5px;padding:7px 13px}
+.rw{display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px;border:1px solid var(--bd);border-radius:14px;margin-bottom:10px;background:var(--cd)}
+.rw .f{display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.rw label{font-size:11px;color:var(--mu);display:block}
+.rb{display:flex;flex-direction:column;gap:4px}.rb button{width:32px;height:32px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+.lg{max-width:380px;margin:12vh auto;padding:24px}.lg input{margin:6px 0}
+.er{color:#b3261e;font-size:13px;min-height:20px}
+.sg{background:color-mix(in srgb,var(--a) 20%,var(--cd));border:1px solid var(--a);padding:10px 12px;border-radius:12px;font-size:13px;margin-bottom:8px}
+.sb{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--cd);border-top:1px solid var(--bd);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;align-items:center;flex-wrap:wrap}.bt:disabled{opacity:.4}#ts{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 18px;border-radius:99px;z-index:99;opacity:0;pointer-events:none;transition:.3s;font-size:13px}#ts.on{opacity:1}
+@media(max-width:820px){.hero,.g2{grid-template-columns:1fr}.hr .tm{display:none}.big{font-size:23px}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="id"><div class="av" id="av"></div><div><b id="hn"></b><small id="ht"></small></div></div><div class="hr"><div class="tm"><b id="hc"></b><div id="hd" style="opacity:.8;font-size:11px"></div></div><button class="ib" id="th" aria-label="থিম">🌙</button></div></div></header>
+<div id="nt"></div>
+<main class="w">
+
+<!-- 📺 LIVE CARD (YouTube + TV news ticker) is rendered into #nt above -->
+
+<!-- 📚 CLASS STATUS HORIZONTAL TICKER -->
+<div class="ticker" aria-label="ক্লাসের সর্বশেষ অবস্থা">
+<div class="tk-lbl">📚 ক্লাস</div>
+<div class="tk-view"><div class="tk-inner"><span class="tk-seg" id="tkSeg1"><span id="nc"></span> <span id="ncc"></span></span><span class="tk-seg" id="tkSeg2" aria-hidden="true"></span></div></div>
+<div class="tk-bar"><i id="cp"></i></div>
+</div>
+
+<section class="hero">
+<div class="c"><h3>🕐 লাইভ সময়</h3><div class="big" id="fc"></div><div id="fd" style="font-size:12.5px;color:var(--mu);margin-top:3px"></div><div class="chips"><span class="chip" id="sr"></span><span class="chip" id="ss"></span></div></div>
+<div class="c" style="border-left:4px solid var(--a)"><h3>🕌 নামাজ লাইভ</h3><div id="nm" class="big" style="font-size:21px"></div><div id="nmc" style="font-size:12.5px;color:var(--mu)"></div><div class="chips" id="nch"></div></div>
+</section>
+<nav id="nav"></nav>
+<div id="pg"></div>
+</main>
+<footer><div class="w"><p id="ft"></p>
+<button class="bt" id="ins">📲 মোবাইলে অ্যাপ ইন্সটল করুন</button>
+<button class="bt s" id="vb">🔐 Vault</button></div></footer>
+
+<div id="ov"></div><div id="ts"></div>
+<script>
+const K='dumki_v1',$=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=()=>new Date().toISOString().slice(0,10);
+const DEF={
+meta:{name:'মোঃ রহমত উল্লাহ নাঈম',en:'Md Rahmat Ullah Nayem',tag:'দুমকি হুজুর',since:'2002',birth:'2002-05-15T05:00',blood:'AB+',sunrise:'05:53',sunset:'17:40',photo:'data:image/jpeg;base64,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',hoff:0,stamp:today()},
+theme:{p:'#065f46',a:'#d4a53a',font:'Noto Sans Bengali',r:20,mode:'auto'},
+live:{u:'https://www.youtube.com/live/IsJTAdC3-Jw?si=XRQEJeJXZNigTk2F',cap:'দুমকি হুজুর — লাইভ'},
+sections:[{id:'personal',t:'ব্যক্তিগত তথ্য',show:true},{id:'class',t:'ক্লাস রুটিন',show:true},{id:'namaz',t:'নামাজ',show:true},{id:'exam',t:'পরীক্ষা',show:true},{id:'contact',t:'যোগাযোগ',show:true}],
+profile:[{k:'পূর্ণ নাম',v:'মোঃ রহমত উল্লাহ নাঈম'},{k:'উপাধি',v:'দুমকি হুজুর'},{k:'জন্মতারিখ',v:'১৫ মে ২০০২, ভোর ৫:০০'},{k:'ধর্ম',v:'ইসলাম'},{k:'জাতীয়তা',v:'বাংলাদেশী'},{k:'উচ্চতা / ওজন',v:'৫\'৬" / ৭০ কেজি+'},{k:'পেশা',v:'শিক্ষক (ইংরেজি)'},{k:'কর্মস্থল',v:'ঝালকাঠি এন এস কামিল মাদরাসা'},{k:'পিতা',v:'আবদুল আজিজ নাসির (ব্যবসায়ী ও প্রাক্তন প্রবাসী)'},{k:'মাতা',v:'ফরিদা বেগম (গৃহিণী)'},{k:'ভাইবোন',v:'২ ভাই ও ১ বোন'},{k:'ঠিকানা',v:'গ্রাম ও উপজেলা দুমকি, জেলা পটুয়াখালী'},{k:'Special Mentor',v:'Muhammad Azizur Rahman Taqy (Sadr Shaheb Huzur)'}],
+edu:['বি. এ (অনার্স) ইন ইংলিশ – চলমান – World University of Bangladesh','বি. এ (অনার্স) ইন ইসলামিক স্টাডিজ – ৩য় বর্ষ – Govt B M College Barishal','কামিল (ফিকহ) – ১ম বর্ষ – Islamic Arabic University','স্নাতক (ফাযিল) – ২০২৪ – Islamic Arabic University','৬ষ্ঠ থেকে আলিম (মানবিক) – Jhalokathi N S Kamil Madrasa, ২০১৪–২০২১','প্রাথমিক শিক্ষা – Maukaran Govt Primary School','ইংরেজি ভাষা কোর্স – English Therapy, Mirpur Dhaka, Mar–May 2025','কম্পিউটার (Word, Excel, PowerPoint) – Bangladesh Technical Education Board, ২০২০'].map(t=>({t})),
+periods:[['08:20','09:15'],['09:15','09:55'],['09:55','10:35'],['10:35','11:15'],['11:15','11:55'],['11:55','12:30'],['12:30','13:05']].map(([s,e])=>({s,e})),
+routine:[
+{day:'Saturday',bn:'শনিবার',p:'×|7th-Eng 1st|8th Sadha Eng 1st|9th Ka Eng language|10th Ka Eng language|Alim 1st Kha Islami Jibon|×'},
+{day:'Sunday',bn:'রবিবার',p:'×|7th-Eng 1st|8th Sadha Eng 1st|×|×|×|×'},
+{day:'Monday',bn:'সোমবার',p:'×|7th-Eng 1st|8th Sadha Eng 1st|9th Kha Eng language|8th Britti Eng 1st|9th Kha Tahrir|×'},
+{day:'Tuesday',bn:'মঙ্গলবার',p:'×|7th-Eng 2nd|8th Sadha Eng 2nd|10th Kha Tahrir|8th Britti Eng 1st|×|×'},
+{day:'Wednesday',bn:'বুধবার',p:'×|7th-Eng 2nd|8th Sadha Eng 2nd|10th Kha Eng language|8th Britti Eng 1st|9th Ka Tahrir|×'},
+{day:'Thursday',bn:'বৃহস্পতিবার',p:'×|7th-Eng 2nd|8th Sadha Eng 2nd|10th Kha Career|×|×|×'}],
+namaz:[{n:'ফজর',s:'04:45',e:'05:53'},{n:'যোহর',s:'12:00',e:'16:01'},{n:'আসর',s:'16:02',e:'17:40'},{n:'মাগরিব',s:'17:40',e:'18:55'},{n:'ইশা',s:'18:55',e:'04:44'}],
+exams:[['2026-11-25','231801','Study of al-Tafsir'],['2026-11-29','231803','Principles and History of Tafsir Literature'],['2026-12-02','231805','Muslim Philosophy and Philosophers'],['2026-12-06','231807','Sufism and some Prominent Sufis and their Contribution'],['2026-12-09','231809','Economic System in Islam'],['2026-12-13','231811','Study of Islamic Law, Personal Law and Law of Inheritance in Islam'],['2027-01-04','231813','Ethics and Values in Islam'],['2027-01-07','231815','History of Muslim World']].map(([d,code,sub])=>({d,code,sub,tm:'13:00'})),
+quotes:[{ar:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا',bn:'নিশ্চয়ই কষ্টের সাথে স্বস্তি আছে',ref:'সূরা ইনশিরাহ ৯৪:৬'},{ar:'خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ',bn:'তোমাদের মধ্যে সর্বোত্তম সে, যে কুরআন শেখে ও শেখায়',ref:'বুখারী ৫০২৭'},{ar:'وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا',bn:'যে আল্লাহকে ভয় করে, আল্লাহ তার জন্য উত্তরণের পথ করে দেন',ref:'সূরা তালাক ৬৫:২'},{ar:'لا تحزن إن الله معنا',bn:'চিন্তা করো না, নিশ্চয় আল্লাহ আমাদের সাথে আছেন',ref:'সূরা তাওবা ৯:৪০'}],
+links:[{i:'💬',t:'WhatsApp',s:'01760-989152',u:'https://wa.me/8801760989152'},{i:'📞',t:'কল করুন',s:'01760-989152',u:'tel:+8801760989152'},{i:'✉️',t:'ইমেইল',s:'mdrahmatullahnayem@gmail.com',u:'mailto:mdrahmatullahnayem@gmail.com'},{i:'📘',t:'Facebook',s:'m.rahmatullahnayem',u:'https://www.facebook.com/m.rahmatullahnayem'},{i:'🏫',t:'মাদরাসা – Official',s:'nskamil.com',u:'https://nskamil.com'},{i:'🏫',t:'মাদরাসা – Sub',s:'ns2.nskamil.com',u:'https://ns2.nskamil.com'},{i:'🤖',t:'ChatGPT',s:'AI Assistant',u:'https://chat.openai.com'},{i:'✦',t:'Gemini',s:'Google AI',u:'https://gemini.google.com'}],
+notices:[],loans:[]};
+const clone=o=>JSON.parse(JSON.stringify(o));
+let D=clone(DEF);try{Object.assign(D,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}if(!D.meta.photo&&!D.meta.noPhoto)D.meta.photo=DEF.meta.photo;
+const J=JSON.stringify,save=()=>{try{localStorage.setItem(K,J(D));return true}catch(e){return false}};try{navigator.storage?.persist?.()}catch(e){}
+const bn=n=>Number(n).toLocaleString('bn-BD',{useGrouping:false});
+const m=t=>{const[a,b]=t.split(':');return +a*60+ +b};
+const f12=t=>{let[h,mm]=t.split(':');h=+h;return(h%12||12)+':'+mm+(h<12?' AM':' PM')};
+const dh=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dhaka'}));
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],DBN=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'];
+let T='personal',qi=0,ni=0;
+
+function sugg(){const s=[],n=Date.now();
+const up=D.exams.map(x=>({...x,ts:new Date(x.d+'T'+x.tm+':00+06:00').getTime()})).filter(x=>x.ts>n).sort((a,b)=>a.ts-b.ts);
+if(D.exams.length&&!up.length)s.push({i:'📝',h:'পরীক্ষার সূচি হালনাগাদ করুন',t:'সব পরীক্ষা শেষ – নতুন সূচি যোগ করুন বা পুরনোগুলো মুছুন',w:1});
+up.slice(0,2).forEach((x,k)=>s.push({i:k?'📅':'⏳',h:k?'এর পরের পরীক্ষা':'আগামী পরীক্ষা',t:x.sub+' • '+x.d+' • '+f12(x.tm),ts:x.ts}));
+if((n-new Date(D.meta.stamp))/864e5>30)s.push({i:'🕌',h:'সময়সূচি যাচাই করুন',t:'নামাজ ও সূর্যোদয়/সূর্যাস্তের সময় ৩০ দিনের বেশি আগে হালনাগাদ হয়েছে – মসজিদের সময়সূচির সাথে মিলিয়ে দেখুন',w:1});
+return s}
+
+/* ── YouTube / any live link helpers ── */
+function ytId(u){
+  if(!u)return'';
+  u=String(u).trim();
+  if(/^[A-Za-z0-9_-]{11}$/.test(u))return u;
+  const m=u.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|live\/|embed\/|shorts\/|v\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/i);
+  return m?m[1]:'';
+}
+function liveEmbed(u){
+  const yid=ytId(u);
+  if(yid)return `<iframe id="ytIf" src="https://www.youtube.com/embed/${yid}?autoplay=1&mute=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  if(/\.(mp4|webm|ogv|ogg)(\?|#|$)/i.test(u))return `<video id="ytVid" src="${esc(u)}" autoplay muted loop playsinline controls></video>`;
+  return `<iframe id="ytIf" src="${esc(u)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+}
+function ytSnd(btn){
+  const f=$('#ytIf'),v=$('#ytVid');
+  if(v){v.muted=!v.muted;if(!v.muted)v.play().catch(()=>{});btn.textContent=v.muted?'🔇':'🔊';return}
+  if(!f)return;
+  const muted=/[?&]mute=1/.test(f.src);
+  f.src=f.src.replace(/mute=[01]/,'mute='+(muted?0:1));
+  btn.textContent=muted?'🔊':'🔇';
+}
+
+let builtKey=null;
+function notice(){
+  const sg=[...D.notices.map(n=>({i:'📢',h:'নোটিশ',t:n.t})),...sugg()];
+  const b=$('#nt');
+  const u=(D.live&&D.live.u)||'';
+  const yid=ytId(u);
+  const canSnd=!!yid||/\.(mp4|webm|ogv|ogg)(\?|#|$)/i.test(u);
+  const key=(yid||u)+'|'+((D.live&&D.live.cap)||'');
+  if(!sg.length&&!key){b.innerHTML='';builtKey=null;return}
+  const k=sg.length?ni%sg.length:0;
+  const x=sg[k]||{i:'📺',h:'লাইভ',t:(D.live&&D.live.cap)||'লাইভ সম্প্রচার চালু আছে'};
+  if(builtKey!==key){
+    b.innerHTML=`<div class="w"><div class="livecard">
+      <div class="lv-head"><span class="lv-dot"></span><b>লাইভ</b><span class="lv-title">${esc((D.live&&D.live.cap)||'')}</span>${key?`<a class="lv-ext" href="${esc(u)}" target="_blank" rel="noopener">লিংক ↗</a>${canSnd?'<button class="lv-snd" onclick="ytSnd(this)" aria-label="সাউন্ড">🔇</button>':''}`:''}</div>
+      ${key?`<div class="lv-frame" id="lvFrame">${liveEmbed(u)}</div>`:''}
+      <div class="lv-ticker"><span class="lv-lbl">সংবাদ</span><div class="tv-box" id="tvBox"></div><div class="dots" id="nvDots"></div></div>
+    </div></div>`;
+    builtKey=key;
+  }
+  const tv=$('#tvBox');
+  if(tv)tv.innerHTML=`<span class="tv-line">${esc(x.t)}${x.ts?`<span class="tkcd" data-ts="${x.ts}"></span>`:''}</span>`;
+  const dots=$('#nvDots');
+  if(dots)dots.innerHTML=sg.map((_,j)=>`<i class="${j==k?'on':''}" onclick="ni=${j};notice()"></i>`).join('');
+  cdn();
+}
+
+function cdn(){document.querySelectorAll('.cdn').forEach(e=>{const s=Math.max(0,Math.floor((+e.dataset.ts-Date.now())/1e3));e.innerHTML=[['দিন',Math.floor(s/86400)],['ঘণ্টা',Math.floor(s%86400/3600)],['মিনিট',Math.floor(s%3600/60)],['সেকেন্ড',s%60]].map(([l,v])=>`<span>${bn(v)}<em>${l}</em></span>`).join('')})}
+function theme(){const t=D.theme,r=document.documentElement;r.style.setProperty('--p',t.p);r.style.setProperty('--a',t.a);r.style.setProperty('--r',t.r+'px');r.style.setProperty('--f',"'"+t.font+"'");
+const dk=t.mode=='dark'||(t.mode=='auto'&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.t=dk?'dark':'light';$('#th').textContent=dk?'☀️':'🌙'}
+
+function shell(){const x=D.meta;$('#hn').textContent=x.en;$('#ht').textContent=x.tag+' • Since '+x.since;$('#ft').textContent='© '+x.name+' • '+x.tag;
+const a=$('#av');a.style.backgroundImage=x.photo?'url('+x.photo+')':'';a.textContent=x.photo?'':x.name.replace('মোঃ ','').charAt(0);
+$('#sr').textContent='🌅 সূর্যোদয় '+f12(x.sunrise);$('#ss').textContent='🌇 সূর্যাস্ত '+f12(x.sunset);
+const vis=D.sections.filter(s=>s.show);if(!vis.find(s=>s.id==T))T=vis[0]?.id;
+$('#nav').innerHTML=vis.map(s=>`<button class="${s.id==T?'on':''}" onclick="T='${s.id}';shell();page()">${esc(s.t)}</button>`).join('');
+notice()}
+
+function page(){const P={
+personal:()=>`<div class="g2"><div class="c"><h2>👤 ব্যক্তিগত তথ্য</h2>${D.profile.map(r=>`<div class="kv"><span>${esc(r.k)}</span><span>${esc(r.v)}</span></div>`).join('')}</div>
+<div style="display:grid;gap:14px;align-content:start"><div class="g2"><div class="c"><h3>🎂 বয়স (লাইভ)</h3><div id="ag" style="font-weight:700;font-size:13px"></div></div><div class="c" style="text-align:center"><h3>🩸 রক্তের গ্রুপ</h3><div class="big" style="color:#c62828;font-size:34px">${esc(D.meta.blood)}</div></div></div>
+<div class="c"><h2>🎓 শিক্ষাগত যোগ্যতা</h2><ol style="padding-left:20px;font-size:13.5px;display:grid;gap:7px">${D.edu.map(e=>'<li>'+esc(e.t)+'</li>').join('')}</ol></div></div></div>
+<div class="c q" style="margin-top:14px"><div class="ar" id="qa"></div><div id="qb" style="margin-top:8px"></div><div id="qr" style="margin-top:6px;font-size:12px;color:var(--a);font-weight:700"></div></div>
+<div class="c" style="margin-top:14px"><h3>🔍 Google সার্চ</h3><div class="gs"><input id="gi" placeholder="Google এ সার্চ করুন..."><button class="bt" onclick="gs()">Search</button></div></div>`,
+class:()=>{const d=DAYS[dh().getDay()];return D.routine.map(r=>`<div class="c" style="margin-bottom:14px"><h2>${esc(r.bn)} ${r.day==d?'<span class="chip on">আজ</span>':''}</h2>${r.p.split('|').map((c,i)=>{const p=D.periods[i];return `<div class="pr ${c.trim()=='×'?'off':''}"><div><small>${bn(i+1)} ঘণ্টা${p?' • '+f12(p.s)+' – '+f12(p.e):''}</small><b>${esc(c)}</b></div><span>${c.trim()=='×'?'ছুটি':'📘'}</span></div>`}).join('')}</div>`).join('')},
+namaz:()=>`<div class="c" style="text-align:center"><h3>এখন চলছে</h3><div class="big" id="nb"></div><div id="nbc" style="font-weight:600"></div><div class="chips" style="justify-content:center"><span class="chip" id="hj"></span></div></div><div style="margin-top:14px">${D.namaz.map((n,i)=>`<div class="pr" data-n="${i}"><b>${esc(n.n)}</b><span>${f12(n.s)} – ${f12(n.e)}</span></div>`).join('')}</div>`,
+exam:()=>D.exams.slice().sort((a,b)=>a.d>b.d?1:-1).map(x=>{const dt=new Date(x.d+'T'+x.tm+':00+06:00');return `<div class="pr"><div><small>📌 ${esc(x.d)} (${DBN[new Date(x.d+'T12:00:00+06:00').getDay()]}) • কোড ${esc(x.code)} • ${f12(x.tm)}</small><b>${esc(x.sub)}</b></div><div class="cd" data-ts="${dt.getTime()}" style="font-weight:700;color:var(--p);font-size:12px;text-align:right"></div></div>`}).join('')||'<div class="c">কোনো পরীক্ষা নেই</div>',
+contact:()=>`<div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">${D.links.map(l=>`<a class="c lk" href="${esc(l.u)}" target="_blank" rel="noopener"><i>${esc(l.i)}</i><div><b>${esc(l.t)}</b><div style="font-size:12px;color:var(--mu)">${esc(l.s)}</div></div></a>`).join('')}</div>`};
+$('#pg').innerHTML=(P[T]||(()=>''))();const g=$('#gi');if(g)g.onkeydown=e=>e.key=='Enter'&&gs();quote();tick()}
+const gs=()=>{const q=$('#gi').value;if(q)open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank')};
+function quote(){const q=D.quotes[qi%D.quotes.length];if(!q||!$('#qa'))return;$('#qa').textContent=q.ar;$('#qb').textContent=q.bn;$('#qr').textContent='— '+q.ref}
+
+function tick(){const d=dh(),o={timeZone:'Asia/Dhaka',hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true},now=new Date();
+const ck=now.toLocaleTimeString('en-US',o);$('#hc').textContent=ck;$('#fc').textContent=ck;
+$('#hd').textContent=now.toLocaleDateString('bn-BD',{timeZone:'Asia/Dhaka',weekday:'long',day:'numeric',month:'short'});
+let hj='';try{const HM=['মুহাররম','সফর','রবিউল আউয়াল','রবিউস সানি','জুমাদাল উলা','জুমাদাস সানি','রজব','শাবান','রমজান','শাওয়াল','জিলকদ','জিলহজ'],p=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{timeZone:'Asia/Dhaka',day:'numeric',month:'numeric',year:'numeric'}).formatToParts(new Date(now.getTime()+(+D.meta.hoff||0)*864e5)),g=t=>p.find(x=>x.type==t).value;hj=bn(g('day'))+' '+HM[+g('month')-1]+' '+bn(g('year').replace(/\D/g,''))+' হিজরি'}catch(e){}
+$('#fd').textContent=now.toLocaleDateString('bn-BD',{timeZone:'Asia/Dhaka',weekday:'long',year:'numeric',month:'long',day:'numeric'})+(hj?' | '+hj:'');const h=$('#hj');if(h)h.textContent=hj;
+const cm=d.getHours()*60+d.getMinutes(),r=D.routine.find(x=>x.day==DAYS[d.getDay()]);let f=0,ps=r?r.p.split('|'):[];
+if(!r)$('#nc').textContent='আজ ক্লাস নেই (ছুটি)';
+ps.forEach((c,i)=>{const p=D.periods[i];if(!p||f||c.trim()=='×')return;const s=m(p.s),e=m(p.e);if(cm>=s&&cm<e){f=1;$('#nc').textContent='✅ '+c+' ('+f12(p.s)+' – '+f12(p.e)+')';$('#ncc').textContent='শেষ হতে '+bn(e-cm)+' মিনিট বাকি';$('#cp').style.width=(cm-s)/(e-s)*100+'%'}});
+if(r&&!f){let nx=ps.findIndex((c,i)=>D.periods[i]&&c.trim()!='×'&&m(D.periods[i].s)>cm);$('#nc').textContent='❌ এখন কোনো ক্লাস নেই';$('#ncc').textContent=nx>=0?'পরের ক্লাস: '+ps[nx]+' – '+f12(D.periods[nx].s):'আজকের ক্লাস শেষ';$('#cp').style.width='0'}
+let ci=-1;D.namaz.forEach((n,i)=>{let s=m(n.s),e=m(n.e),c=cm;if(e<=s){e+=1440;if(c<s)c+=1440}if(c>=s&&c<e)ci=i});
+let ni2=ci>=0?(ci+1)%D.namaz.length:Math.max(0,D.namaz.findIndex(n=>m(n.s)>cm)),nx=D.namaz[ni2]||{n:'',s:'00:00'};if(!nx.n)nx={n:'',s:'00:00'};
+let df=m(nx.s)-cm;if(df<0)df+=1440;const cur=D.namaz[ci];
+$('#nm').textContent=cur?cur.n+' চলছে':'ওয়াক্তের বিরতি';$('#nmc').textContent='পরবর্তী '+nx.n+' • বাকি '+bn(Math.floor(df/60))+' ঘ '+bn(df%60)+' মি';
+$('#nch').innerHTML=D.namaz.map((n,i)=>`<span class="chip ${i==ci?'on':''}">${esc(n.n)} ${f12(n.s)}</span>`).join('');
+const nb=$('#nb');if(nb){nb.textContent=cur?cur.n:'—';$('#nbc').textContent=$('#nmc').textContent;document.querySelectorAll('[data-n]').forEach(e=>e.classList.toggle('now',+e.dataset.n==ci))}
+const ag=$('#ag');if(ag){const b=new Date(D.meta.birth+':00+06:00'),a=new Date();let y=a.getFullYear()-b.getFullYear(),mo=a.getMonth()-b.getMonth(),dd=a.getDate()-b.getDate();if(dd<0){mo--;dd+=new Date(a.getFullYear(),a.getMonth(),0).getDate()}if(mo<0){y--;mo+=12}
+ag.innerHTML=bn(y)+' বছর '+bn(mo)+' মাস '+bn(dd)+' দিন<br>'+bn(a.getHours())+' ঘ '+bn(a.getMinutes())+' মি '+bn(a.getSeconds())+' সে'}
+document.querySelectorAll('.cd').forEach(e=>{const t=+e.dataset.ts-Date.now();if(t<=0){e.textContent='শেষ';return}const s=Math.floor(t/1e3);e.innerHTML=bn(Math.floor(s/86400))+'দ '+bn(Math.floor(s%86400/3600))+'ঘ '+bn(Math.floor(s%3600/60))+'মি '+bn(s%60)+'সে'});
+document.querySelectorAll('.tkcd').forEach(e=>{const t=+e.dataset.ts-Date.now();if(t<=0){e.textContent='• শুরু হয়েছে';return}const s=Math.floor(t/1e3);e.textContent='• ⏳ '+bn(Math.floor(s/86400))+'দ '+bn(Math.floor(s%86400/3600))+'ঘ '+bn(Math.floor(s%3600/60))+'মি '+bn(s%60)+'সে'});
+const s1=$('#tkSeg1'),s2=$('#tkSeg2');if(s1&&s2)s2.textContent=s1.textContent}
+
+function all(){theme();shell();page()}
+setInterval(()=>{tick();cdn()},1000);setInterval(()=>{qi++;quote();ni++;notice()},5000);
+$('#th').onclick=()=>{D.theme.mode=document.documentElement.dataset.t=='dark'?'light':'dark';save();theme()};
+
+/* Install */
+let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+$('#ins').onclick=()=>{if(dp){dp.prompt();dp=null;return}
+const bad=!/^https?:$/.test(location.protocol);
+modal('<h2>📲 অ্যাপ ইন্সটল</h2>'+(bad?'<div class="sg">⚠️ আপনি পেজটি ফাইল হিসেবে (content:// / file://) খুলেছেন – এভাবে ইন্সটল হয় না। হোস্ট করা https:// লিংকে Chrome-এ খুলুন।</div>':'')+'<p style="font-size:14px">Android (Chrome): ⋮ মেনু → <b>Add to Home screen</b> / <b>Install app</b><br><br>iPhone (Safari): Share ⬆️ → <b>Add to Home Screen</b><br><br>ডেস্কটপ Chrome/Edge: ঠিকানা বারের ডানে ইন্সটল আইকন।<br><br><small>পূর্ণাঙ্গ অফলাইন অ্যাপ হিসেবে ইন্সটলের জন্য সাথের "অ্যাপ প্যাকেজ" Netlify/GitHub Pages-এ আপলোড করুন।</small></p>')};
+function modal(h){const o=$('#ov');o.innerHTML='<div class="lg c">'+h+'<br><button class="bt s" onclick="$(\'#ov\').classList.remove(\'on\')">বন্ধ করুন</button></div>';o.classList.add('on')}
+
+/* Vault */
+const EM='mdrahmatullahnayem@gmail.com',PW='01760989152';let fail=0,lock=0,A={tab:'meta',ok:false,msg:''};
+$('#vb').onclick=()=>A.ok?adm():login();
+function login(){modal(`<h2>🔐 Vault</h2><input id="le" type="email" placeholder="ইমেইল" autocomplete="username"><input id="lp" type="password" placeholder="পাসওয়ার্ড" autocomplete="current-password"><div class="er" id="ler"></div><button class="bt" onclick="doLogin()">প্রবেশ</button> `)}
+function doLogin(){if(Date.now()<lock){$('#ler').textContent='কিছুক্ষণ পরে চেষ্টা করুন';return}
+if($('#le').value.trim().toLowerCase()==EM&&$('#lp').value==PW){A.ok=true;fail=0;adm()}else{if(++fail>=5){lock=Date.now()+30000;fail=0}$('#ler').textContent='ইমেইল বা পাসওয়ার্ড ভুল'}}
+const L={profile:[['k','শিরোনাম'],['v','মান']],edu:[['t','বিবরণ']],periods:[['s','শুরু','time'],['e','শেষ','time']],routine:[['day','Day (English)'],['bn','বার'],['p','ঘণ্টাগুলো | দিয়ে আলাদা (× = ছুটি)']],namaz:[['n','নাম'],['s','শুরু','time'],['e','শেষ','time']],exams:[['d','তারিখ','date'],['tm','সময়','time'],['code','কোড'],['sub','বিষয়']],quotes:[['ar','আরবি'],['bn','অনুবাদ'],['ref','সূত্র']],links:[['i','আইকন'],['t','নাম'],['s','বিবরণ'],['u','লিংক (https:// / tel: / mailto:)']],notices:[['t','নোটিশ লিখুন']],loans:[['d','তারিখ','date'],['desc','বিবরণ'],['db','ঋণ ৳','number'],['cr','পরিশোধ ৳','number'],['nt','মন্তব্য']],sections:[['t','ট্যাবের নাম'],['show','দেখাবে','chk']]};
+const O={meta:[['name','নাম (বাংলা)'],['en','নাম (ইংরেজি)'],['tag','উপাধি'],['since','Since'],['birth','জন্ম তারিখ ও সময়','datetime-local'],['blood','রক্তের গ্রুপ'],['sunrise','সূর্যোদয়','time'],['sunset','সূর্যাস্ত','time'],['hoff','হিজরি তারিখ সমন্বয় (দিন: -1, 0, +1)','number']],
+live:[['u','লাইভ ভিডিও লিংক (YouTube watch?v= / /live/ / .mp4)'],['cap','ক্যাপশন / শিরোনাম']],
+theme:[['p','মূল রং','color'],['a','অ্যাকসেন্ট রং','color'],['font','ফন্ট','sel:Noto Sans Bengali,Hind Siliguri,Noto Serif Bengali'],['r','কার্ড কোণ (px)','range'],['mode','মোড','sel:auto,light,dark']]};
+const TN={meta:'প্রোফাইল',live:'লাইভ ভিডিও',theme:'ডিজাইন',sections:'ট্যাব',profile:'তথ্য',edu:'শিক্ষা',periods:'ঘণ্টার সময়',routine:'রুটিন',namaz:'নামাজ',exams:'পরীক্ষা',quotes:'বাণী',links:'যোগাযোগ',notices:'নোটিশ',loans:'লোন হিসাব',data:'ব্যাকআপ'};
+function inp(f,v,pre){const[k,l,t='text']=f;if(t=='chk')return `<div><label>${l}</label><input type="checkbox" ${v?'checked':''} style="width:auto" onchange="${pre}this.checked)"></div>`;
+if(t.startsWith('sel:'))return `<div><label>${l}</label><select onchange="${pre}this.value)">${t.slice(4).split(',').map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}</select></div>`;
+return `<div><label>${l}</label><input type="${t}" value="${esc(v)}" oninput="${pre}this.value)" ${t=='color'?'style="height:40px;padding:3px"':''}></div>`}
+function adm(){if(!W){W=clone(D);H=[J(W)];HI=0;dirty=false}const o=$('#ov'),k=A.tab;let b='';
+if(O[k]){b=`<div class="c" style="display:grid;gap:10px">`+O[k].map(f=>inp(f,W[k]?.[f[0]],`ob('${k}','${f[0]}',`)).join('')+(k=='meta'?`<div><label>প্রোফাইল ছবি</label><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px">${W.meta.photo?'<img src="'+W.meta.photo+'" style="width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--a)">':''}<label class="bt s" style="cursor:pointer">🖼️ গ্যালারি<input type="file" accept="image/*" hidden onchange="ph(this)"></label><label class="bt s" style="cursor:pointer">📷 ক্যামেরা<input type="file" accept="image/*" capture="user" hidden onchange="ph(this)"></label></div> ${W.meta.photo?'<button class="bt s" onclick="W.meta.photo=\'\';W.meta.noPhoto=1;chg(1)">ছবি মুছুন</button>':''}</div>`:'')+`</div>`;
+if(k=='live')b+='<div class="sg">💡 YouTube ভিডিও/লাইভ লিংক (watch?v=…, youtu.be/…, youtube.com/live/…) অথবা সরাসরি ভিডিও ফাইল (.mp4) লিংক দিন। সংরক্ষণের পর সাথে সাথে লাইভ প্লে শুরু হবে — লিংক যেকোনো সময় বদলাতে পারবেন।</div>'}
+else if(k=='data'){b=`<div class="c"><p style="font-size:13px;margin-bottom:8px">নিচের কোডটি কপি করে সংরক্ষণ করুন; অন্য ডিভাইসে পেস্ট করে "ইমপোর্ট" দিলে সব তথ্য ফিরে আসবে।</p><textarea id="bk" rows="8">${esc(JSON.stringify(D))}</textarea><br><br><button class="bt" onclick="imp()">ইমপোর্ট</button> <button class="bt d" onclick="rs(this)">সব রিসেট</button><div class="er" id="bm">${A.msg}</div></div>`+bkh()}
+else{const fl=L[k],li=W[k],ro=k=='sections';
+if(k=='loans'){const d=li.reduce((a,x)=>a+(+x.db||0),0),c=li.reduce((a,x)=>a+(+x.cr||0),0);b+=`<div class="c" style="margin-bottom:10px"><b>মোট ঋণ ${bn(d)}৳ • পরিশোধ ${bn(c)}৳ • বাকি ${bn(d-c)}৳</b><br><a href="https://1drv.ms/x/c/1f34f578bf5dafd3/IQCl35OsmKbwR7ttenzULYkDAaA5yQearZHeuD--11GpK-k?e=hsIQ1h" target="_blank" style="font-size:12px">OneDrive শিট খুলুন ↗</a></div>`}
+if(k=='notices'){b+=sugg().map(s=>`<div class="sg">💡 সাজেশন: ${esc(s.h+': '+s.t)}</div>`).join('')}
+b+=li.map((x,i)=>{const obj=typeof x=='object';return `<div class="rw"><div class="f">${fl.map(f=>inp(f,obj?x[f[0]]:x,`ed('${k}',${i},'${f[0]}',`)).join('')}</div><div class="rb"><button onclick="mv('${k}',${i},-1)">↑</button><button onclick="mv('${k}',${i},1)">↓</button>${k=='sections'?'':`<button onclick="rm('${k}',${i})">✕</button>`}</div></div>`}).join('');
+if(k!='sections')b+=`<button class="bt" onclick="ad('${k}')">＋ নতুন যোগ করুন</button>`}
+o.innerHTML=`<div class="ah"><b>🔐 Vault</b><div><button class="bt s" onclick="lo()">লগআউট</button> <button class="bt" onclick="closeA()">সাইট দেখুন</button></div></div><div class="at">${Object.keys(TN).map(t=>`<button class="bt ${t==k?'':'s'}" onclick="A.tab='${t}';adm()">${TN[t]}</button>`).join('')}</div><div class="w" style="padding-bottom:120px">${A.warn?'<div class="sg">⚠️ অসংরক্ষিত পরিবর্তন আছে! সংরক্ষণ চাপুন, নইলে আবার "সাইট দেখুন" চাপলে বাতিল হবে।</div>':''}${b}</div><div id="sb" class="sb"></div>`;o.classList.add('on');bar()}
+let W=null,H=[],HI=0,dirty=false,tm=0;
+function flush(){clearTimeout(tm);if(!W)return;if(J(W)!==H[HI]){H=H.slice(0,HI+1);H.push(J(W));if(H.length>80)H.shift();HI=H.length-1}dirty=J(W)!==J(D);bar()}
+function chg(re){flush();if(re)adm()}
+function typ(){dirty=true;bar();clearTimeout(tm);tm=setTimeout(flush,700)}
+function bar(){const b=$('#sb');if(!b)return;b.innerHTML=`<span style="font-size:12.5px;flex:1;min-width:120px">${dirty?'🟠 অসংরক্ষিত পরিবর্তন':'🟢 সব সংরক্ষিত'}</span><button class="bt s" ${HI>0||dirty?'':'disabled'} onclick="undo()">↶ আগের</button><button class="bt s" ${HI<H.length-1?'':'disabled'} onclick="redo()">↷ পরের</button><button class="bt s" ${dirty?'':'disabled'} onclick="disc()">বাতিল</button><button class="bt" ${dirty?'':'disabled'} onclick="sv()">💾 সংরক্ষণ</button>`}
+function undo(){flush();if(HI>0){HI--;W=JSON.parse(H[HI]);dirty=J(W)!==J(D);adm()}}
+function redo(){flush();if(HI<H.length-1){HI++;W=JSON.parse(H[HI]);dirty=J(W)!==J(D);adm()}}
+function disc(){W=clone(D);H=[J(W)];HI=0;dirty=false;A.warn=0;adm();toast('পরিবর্তন বাতিল হয়েছে')}
+function sv(){flush();const old=J(D);D=clone(W);if(!save()){D=JSON.parse(old);toast('❌ সংরক্ষণ ব্যর্থ – ব্রাউজার স্টোরেজ বন্ধ বা পূর্ণ');return}
+try{const b=JSON.parse(localStorage.getItem(K+'_bk')||'[]');b.unshift({t:new Date().toISOString(),d:old});localStorage.setItem(K+'_bk',J(b.slice(0,8)))}catch(e){}
+H=[J(W)];HI=0;dirty=false;A.warn=0;builtKey=null;all();adm();toast('✅ সংরক্ষিত হয়েছে')}
+function toast(t){const e=$('#ts');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2400)}
+function closeA(){flush();if(dirty&&!A.warn){A.warn=1;adm();return}W=null;dirty=false;A.warn=0;$('#ov').classList.remove('on')}
+function lo(){flush();if(dirty&&!A.warn){A.warn=1;adm();return}W=null;dirty=false;A.warn=0;A.ok=false;$('#ov').classList.remove('on')}
+function bkh(){let b=[];try{b=JSON.parse(localStorage.getItem(K+'_bk')||'[]')}catch(e){}return `<div class="c" style="margin-top:12px"><b>🕘 পূর্বের সংরক্ষিত সংস্করণ</b><div style="margin-top:8px">`+(b.length?b.map((x,i)=>`<div class="pr"><span style="font-size:13px">${new Date(x.t).toLocaleString('bn-BD')}</span><button class="bt s" onclick="rb(${i})">ফিরে যান</button></div>`).join(''):'<small>সংরক্ষণের পর এখানে আগের সংস্করণ জমা হবে</small>')+`</div></div>`}
+function rb(i){let b=[];try{b=JSON.parse(localStorage.getItem(K+'_bk')||'[]')}catch(e){}if(b[i]){W=Object.assign(clone(DEF),JSON.parse(b[i].d));chg(1);toast('ড্রাফটে ফেরানো হয়েছে – সংরক্ষণ চাপুন')}}
+function ob(g,k,v){W[g]=W[g]||{};W[g][k]=v;if(g=='meta'&&(k=='sunrise'||k=='sunset'))W.meta.stamp=today();typ()}
+function ed(k,i,f,v){W[k][i][f]=v;if(k=='namaz')W.meta.stamp=today();typ()}
+function mv(k,i,d){const a=W[k],j=i+d;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];chg(1)}
+function rm(k,i){W[k].splice(i,1);chg(1)}
+function ad(k){const N={profile:{k:'',v:''},edu:{t:''},periods:{s:'08:00',e:'08:40'},routine:{day:'Friday',bn:'শুক্রবার',p:'×|×|×|×|×|×|×'},namaz:{n:'',s:'00:00',e:'00:00'},exams:{d:today(),tm:'13:00',code:'',sub:''},quotes:{ar:'',bn:'',ref:''},links:{i:'🔗',t:'',s:'',u:'https://'},notices:{t:''},loans:{d:today(),desc:'',db:0,cr:0,nt:''}};W[k].push(N[k]);chg(1)}
+function ph(el){const f=el.files&&el.files[0];if(!f)return;toast('ছবি প্রসেস হচ্ছে...');const bad=()=>toast('❌ ছবি পড়া যায়নি – JPG/PNG ছবি বেছে নিন');const r=new FileReader();r.onerror=bad;r.onload=()=>{const im=new Image();im.onerror=bad;im.onload=()=>{try{const c=document.createElement('canvas'),s=Math.min(im.width,im.height);c.width=c.height=240;c.getContext('2d').drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,240,240);W.meta.photo=c.toDataURL('image/jpeg',.82);el.value='';chg(1);toast('ছবি যোগ হয়েছে – সংরক্ষণ চাপুন')}catch(e){bad()}};im.src=r.result};r.readAsDataURL(f)}
+function imp(){try{const j=JSON.parse($('#bk').value);if(!j.meta)throw 0;W=Object.assign(clone(DEF),j);A.msg='✅ ড্রাফটে ইমপোর্ট হয়েছে – সংরক্ষণ চাপুন';chg(1)}catch(e){$('#bm').textContent='কোডটি সঠিক নয়'}}
+function rs(b){if(b.dataset.s){W=clone(DEF);A.msg='';chg(1)}else{b.dataset.s=1;b.textContent='নিশ্চিত? আবার চাপুন'}}
+all();
+</script>
+</body>
+</html>
